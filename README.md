@@ -1,143 +1,21 @@
-<!--# Hi I'm Dani 👋
-[![Linkedin Badge](https://img.shields.io/badge/-Dani-blue?style=flat&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/dani-sofer/
-)](https://www.linkedin.com/in/dani-sofer/)
-[![Messenger Badge](https://img.shields.io/badge/-Dani-0078FF?style=flat&logo=Messenger&logoColor=white)](https://m.me/soferdani "Connect on Facebook")
-[![Twitter Badge](https://img.shields.io/badge/-@SoferDani-1ca0f1?style=flat&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/SoferDani)](https://twitter.com/SoferDani)
-[![Instagram Badge](https://img.shields.io/badge/-@danisofer-purple?style=flat&logo=instagram&logoColor=white&link=https://instagram.com/danisofer/)](https://instagram.com/danisofer)
-[![Gmail Badge](https://img.shields.io/badge/-soferdani-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:soferdani@gmail.com)](mailto:soferdani.com)
--->
+# Dani Sofer
 
+I build AI agents and automation for businesses that run on ERPs, spreadsheets and email. Based in Israel, independent since 2025.
 
-# Hi, I'm Daniel Sofer 👋
+Before that: 9 years across fraud analysis, RPA at EY, and full stack at BlinkOps and Innovi. I'm an industrial engineer by training, so I usually start from the process and get to the code second.
 
-**AI & Automation Engineer | Full Stack Developer | Product-minded Builder**
+## Things you can open right now
 
-I build practical software systems that combine **engineering, automation, and business thinking**.  
-My background spans **full stack development, AI workflows, process automation, and B2B product delivery**.
+- **[agentic-sdlc-demo](https://github.com/soferdani/agentic-sdlc-demo)**: ticket → PRD → plan → PR, with a human gate at each step. An Agent Skill, Claude Code commands and hooks, plus a demo app with zero dependencies. I built it for a workshop I ran with an enterprise dev team.
+- **[Live demos](https://soferdani.github.io/night-shift-demos/)**: small products one of my agents builds overnight. Sample data only. Click around.
+- **[sinonjs/fake-timers #419](https://github.com/sinonjs/fake-timers/pull/419)**: my `hasRef` patch, merged. That library sits under Jest's fake timers.
 
-I enjoy working on products that solve real operational problems — especially where **LLMs, automation, APIs, and strong system design** can create measurable value.
+## How I work
 
----
+I ship the smallest thing a real person can use, then I watch them use it.
 
-## About me
+Most of my code is private client work, so the three links above are the honest sample.
 
-- Industrial Engineering background with hands-on software engineering experience
-- Building across **frontend, backend, databases, APIs, and cloud environments**
-- Interested in **AI agents, automation systems, internal tools, SaaS, and product infrastructure**
-- Strong at connecting **technical implementation** with **business needs and execution**
-- Comfortable working from idea → architecture → implementation → production
+## Talk to me
 
----
-
-## What I work with
-
-### Languages & Core
-- TypeScript
-- JavaScript
-- SQL
-- Python
-
-### Frontend
-- React
-- Next.js
-- Angular
-- Tailwind CSS
-
-### Backend
-- Node.js
-- Express
-- REST APIs
-- Authentication & authorization
-- System design for scalable web apps
-
-### Data & Infrastructure
-- PostgreSQL
-- Prisma
-- MongoDB
-- Docker
-- Kubernetes
-- GitHub Actions
-
-### AI / Automation
-- LLM workflow design
-- AI agents
-- Prompt-driven systems
-- Process automation
-- API orchestration
-- RPA mindset for business efficiency
-
----
-
-## What I care about
-
-I like building software that is:
-
-- useful, not just impressive
-- clear and maintainable
-- tied to a real business need
-- production-aware
-- designed with ownership and reliability in mind
-
-A lot of my work sits at the intersection of:
-
-- **software engineering**
-- **AI automation**
-- **product thinking**
-- **business operations**
-
----
-
-## Selected focus areas
-
-- AI-powered internal tools
-- Automation systems for business workflows
-- Full stack SaaS products
-- B2B platforms
-- Operational and process-heavy products
-- Developer-friendly system architecture
-
----
-
-## Current direction
-
-Right now I’m especially focused on building and exploring:
-
-- **AI-native products**
-- **automation platforms**
-- **agent workflows**
-- **practical SaaS opportunities**
-- **systems that reduce manual work and create leverage**
-
----
-
-## Let’s connect
-
-- LinkedIn: [Daniel Sofer](https://www.linkedin.com/in/dani-sofer/)
-- Email: soferdani@gmail.com
-
----
-
-## GitHub philosophy
-
-I use GitHub to share projects, experiments, and systems I’m building or exploring.  
-Most of what interests me sits around **real-world software**, **automation**, **AI applications**, and **business-oriented products**.
-
-Thanks for stopping by.
-
-
-
-
-<!--
-**soferdani/soferdani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[soferdani.com](https://www.soferdani.com) · [LinkedIn](https://www.linkedin.com/in/dani-sofer/) · soferdani@gmail.com
